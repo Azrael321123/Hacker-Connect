@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>HACKER CONNECT</title>
+
+<meta name="theme-color" content="#080d12">
+
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icon.svg">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">HC</div>
+
+    <div>
+        <h2>HACKER CONNECT</h2>
+        <small>CYBERSECURITY NETWORK</small>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <span class="green">CONNECT • LEARN • DEFEND</span>
+
+    <h1>
+        YOUR CYBER<br>
+        <span>COMMUNITY</span>
+    </h1>
+
+    <p>
+        Ethical Hackers, Red Teamers
+        and Penetration Testers.
+    </p>
+</section>
+
+<nav class="navigation">
+    <button onclick="showPage('home')">HOME</button>
+    <button onclick="showPage('tutorials')">TUTORIALS</button>
+    <button onclick="showPage('tools')">TOOLS</button>
+    <button onclick="showPage('discovery')">DISCOVERY</button>
+</nav>
+
+<section id="home" class="page active">
+
+    <h2>Dashboard</h2>
+
+    <div class="card" onclick="showPage('tutorials')">
+        <h3>📚 Tutorials</h3>
+        <p>Cybersecurity learning center.</p>
+    </div>
+
+    <div class="card" onclick="showPage('tools')">
+        <h3>🛠 Tools Arsenal</h3>
+        <p>Free cybersecurity tools.</p>
+    </div>
+
+    <div class="card" onclick="showPage('discovery')">
+        <h3>📡 Hacker Discovery</h3>
+        <p>Discover public security profiles.</p>
+    </div>
+
+</section>
+
+<section id="tutorials" class="page">
+
+    <h2>Tutorials</h2>
+
+    <div class="card">
+        <h3>Beginner</h3>
+        <p>Linux, Networking, Python.</p>
+        <a href="https://overthewire.org/wargames/">
+        Start Learning ↗</a>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>Web Security and OWASP.</p>
+        <a href="https://portswigger.net/web-security">
+        Start Learning ↗</a>
+    </div>
+
+    <div class="card">
+        <h3>Advanced</h3>
+        <p>Penetration Testing and Forensics.</p>
+        <a href="https://academy.hackthebox.com/">
+        Start Learning ↗</a>
+    </div>
+
+    <div class="card">
+        <h3>Expert</h3>
+        <p>Red Team and Security Research.</p>
+        <a href="https://attack.mitre.org/">
+        Explore ↗</a>
+    </div>
+
+</section>
+
+<section id="tools" class="page">
+
+    <h2>Tools Arsenal</h2>
+
+    <div id="toolsList"></div>
+
+</section>
+
+<section id="discovery" class="page">
+
+    <h2>Hacker Discovery</h2>
+
+    <p>
+    Search publicly available GitHub
+    cybersecurity profiles.
+    </p>
+
+    <input
+        id="searchInput"
+        placeholder="security researcher in:bio"
+    >
+
+    <button onclick="searchHackers()">
+        SEARCH
+    </button>
+
+    <div id="discoveryResults"></div>
+
+    <h3>Saved Candidates</h3>
+
+    <div id="savedCandidates"></div>
+
+</section>
+
+</main>
+
+<footer>
+    HACKER CONNECT © 2026
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
